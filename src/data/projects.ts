@@ -14,6 +14,7 @@ export const projects: Project[] = [
     tags: ["Education", "Management", "Web App"],
     repo: "https://github.com/moizdevs/school-management-MERN-",
     image: "/images/projects/school management system.jpg",
+    live:"https://schoolmanage-rho.vercel.app/",
     hue: 262,
     featured: true,
   },
