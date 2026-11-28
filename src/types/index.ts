@@ -6,6 +6,8 @@ export type Project = {
   tags: string[];
   /** Live preview URL. Leave undefined if there is none. */
   live?: string;
+  technologies: string[];
+  deployment: {} | null;
   /** GitHub repository URL. Falls back to the GitHub profile when undefined. */
   repo?: string;
   /** Screenshot path inside /public (e.g. /images/projects/chatnova.png). Placeholder art is used when undefined. */

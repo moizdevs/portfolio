@@ -1,4 +1,5 @@
 import type { Project } from "@/types";
+import { platform } from "os";
 
 /**
  * Add or edit projects here. To use a real screenshot, drop the image into
@@ -11,8 +12,19 @@ export const projects: Project[] = [
     title: "School Management System",
     tagline: "Streamlined administration",
     description: "Comprehensive school management solution.",
-    tags: ["Education", "Management", "Web App"],
+    tags: ["Education", "Management", "Web App", "RBAC", "MailTrap"],
     repo: "https://github.com/moizdevs/school-management-MERN-",
+    technologies: [
+      "Vite",
+      "Nodejs",
+      "Express",
+      "Mongodb",
+      "Tailwind-Css"
+    ],
+    deployment: {
+      frontend: "vercel",
+      backend: "railway"
+    },
     image: "/images/projects/school management system.jpg",
     live:"https://schoolmanage-rho.vercel.app/",
     hue: 262,
@@ -24,6 +36,15 @@ export const projects: Project[] = [
     tagline: "AI-powered chatbot",
     description: "AI-powered chatbot application.",
     tags: ["AI", "Chatbot", "Web App"],
+    technologies: [
+      "NextJs",
+      "PostgresSql",
+      "Gemini-Flash-API-Key",
+      "Tailwind-Css"
+    ],
+    deployment: {
+      platform: "vercel",
+    },
     live: "https://chat-nova-rho.vercel.app/",
     repo: "https://github.com/moizdevs/ChatBot",
     image: "/images/projects/chatnova.jpg",
@@ -36,6 +57,14 @@ export const projects: Project[] = [
     tagline: "Elegant online store",
     description: "Modern e-commerce website with an elegant shopping experience.",
     tags: ["E-commerce", "Frontend"],
+    technologies: [
+      "NextJs",
+      "Mongodb",
+      "Tailwind-Css",
+    ],
+    deployment: {
+      platform: "vercel",
+    },
     live: "https://kristi-rho.vercel.app/",
     repo: "https://github.com/moizdevs/kristi",
     image: "/images/projects/kristi-rho.jpg",
@@ -48,6 +77,15 @@ export const projects: Project[] = [
     tagline: "YouTube-inspired player",
     description: "A YouTube-inspired video browsing and playback interface.",
     tags: ["JavaScript", "UI", "Video"],
+    technologies: [
+      "HTML5",
+      "CSS",
+      "JS",
+      "Youtube-Api"
+    ],
+    deployment: {
+      platform: "vercel",
+    },
     live: "https://moizdevs.github.io/video-Player/",
     repo: "https://github.com/moizdevs/video-Player",
     image: "/images/projects/video-player.jpg",
@@ -59,6 +97,12 @@ export const projects: Project[] = [
     title: "Music Player",
     tagline: "Spotify-inspired player",
     description: "Music player application inspired by Spotify.",
+    technologies: [
+      "HTML5",
+      "CSS",
+      "JS",
+    ],
+    deployment: null,
     tags: ["UI", "Audio"],
     repo: "https://github.com/moizdevs/Spotify-Clone-JS",
     image: "/images/projects/spotify-clone.jpg",
@@ -69,9 +113,15 @@ export const projects: Project[] = [
     title: "Funding Application",
     tagline: "Payment integration",
     description: "Application featuring payment integration.",
+    technologies: [
+      "NextJs",
+      "Mongodb",
+      "Tailwind-Css",
+    ],
+    deployment: null,
     image: "/images/projects/get-me-chai.jpg",
     repo: "https://github.com/moizdevs/get-me-a-chai",
-    tags: ["Payments", "Web App"],
+    tags: ["Payments", "Web App", "Stripe"],
     hue: 30,
   },
 ];

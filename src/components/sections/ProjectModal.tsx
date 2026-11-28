@@ -69,6 +69,44 @@ export function ProjectModal({ project, onClose }: { project: Project | null; on
                   </span>
                 ))}
               </div>
+
+              <div className="mt-4">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-gray-400">
+                  Technologies Used
+                </p>
+                {project.technologies?.length > 0 && (
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {project.technologies.map((t) => (
+                      <span
+                        key={t}
+                        className="rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs text-emerald-200"
+                      >
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              {Object.keys(project.deployment ?? {}).length > 0 && (
+                <div className="mt-4">
+                  <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-gray-400">
+                    Deployment
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {Object.entries(project.deployment !=null && project.deployment).map(([key, value]: any) => (
+                      <span
+                        key={key}
+                        className="inline-flex items-center gap-1.5 rounded-md border border-sky-400/20 bg-sky-500/10 px-2.5 py-1 text-xs"
+                      >
+                        <span className="capitalize text-gray-400">{key}: </span>
+                        <span className="font-mono text-sky-200">{value}</span>
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               <div className="mt-8 flex flex-wrap gap-3">
                 {project.live && (
                   <Button href={project.live} external>
